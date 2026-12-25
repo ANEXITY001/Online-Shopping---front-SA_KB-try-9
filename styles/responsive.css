@@ -1,0 +1,92 @@
+@media (min-width: 700px) {
+  .container {
+    padding: 0 var(--space-lg) var(--space-2xl);
+  }
+
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bank-cards,
+  .checkout-grid,
+  .auth-grid,
+  .admin-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bank-ops {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .totals {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 1100px) {
+  .catalog-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .order-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 699px) {
+  :root {
+    --header-offset: 190px;
+    --text-2xl: 26px;
+    --text-xl: 21px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .nav {
+    gap: var(--space-xs);
+  }
+
+  .nav-btn,
+  .chip,
+  .tab {
+    flex: 1 1 auto;
+    min-height: 36px;
+    padding: 0 var(--space-sm);
+    font-size: var(--text-xs);
+  }
+
+  .row .btn {
+    flex: 1 1 140px;
+  }
+
+  .field--num {
+    flex: 1 1 120px;
+  }
+
+  .form--inline .btn {
+    flex: 1 1 140px;
+  }
+
+  .catalog-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .table {
+    min-width: 640px;
+  }
+}
